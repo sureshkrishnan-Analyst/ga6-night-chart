@@ -46,5 +46,13 @@
   "level": "success",
   "kind": "graded",
   "text": "Submitted 12 dates: 12/12 exact, best mark 1"
+ },
+ {
+  "id": "1797628620293-aws",
+  "t": "2026-12-18T21:17:00Z",
+  "host": "aws",
+  "level": "success",
+  "kind": "done",
+  "text": "Full mark recorded (score 1). Watcher stopped."
  }
 ]

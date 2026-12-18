@@ -258,3 +258,4 @@
 2026-12-18 21:16:57 direct extraction: readout+images=12, data=0, tooltip=0, script=0, text=0 -> readout+images
 2026-12-18 21:16:59 graded: 12/12 exact, best mark 1
 2026-12-18 21:16:59 EVENT [success] graded: Submitted 12 dates: 12/12 exact, best mark 1
+2026-12-18 21:17:00 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
