@@ -244,3 +244,15 @@
 2026-12-18 21:15:49 no chart open
 2026-12-18 21:16:20 chart is OPEN (best so far 0, attempt 1/8)
 2026-12-18 21:16:20 EVENT [success] chart_open: Chart is OPEN — aws watcher is extracting and submitting now
+2026-12-18 21:16:52 saved page dump 20261218-211652 on this server
+2026-12-18 21:16:57 digit images: 12; tesseract read 9, claude read 12
+2026-12-18 21:16:57 D01: readings differ [('consensus', '93904'), ('llm', '93904'), ('tesseract', '394')] -> 93904
+2026-12-18 21:16:57 D02: readings differ [('consensus', '28137'), ('llm', '28137'), ('tesseract', '2')] -> 28137
+2026-12-18 21:16:57 D03: readings differ [('consensus', '31597'), ('llm', '31597'), ('tesseract', '13')] -> 31597
+2026-12-18 21:16:57 D04: readings differ [('consensus', '66604'), ('llm', '66604'), ('tesseract', '4')] -> 66604
+2026-12-18 21:16:57 D05: readings differ [('consensus', '62669'), ('llm', '62669'), ('tesseract', '2')] -> 62669
+2026-12-18 21:16:57 D06: readings differ [('consensus', '99199'), ('llm', '99199'), ('tesseract', '335153')] -> 99199
+2026-12-18 21:16:57 D07: readings differ [('consensus', '94787'), ('llm', '94787'), ('tesseract', '34')] -> 94787
+2026-12-18 21:16:57 D09: readings differ [('consensus', '56178'), ('llm', '56178'), ('tesseract', '15')] -> 56178
+2026-12-18 21:16:57 D11: readings differ [('consensus', '61361'), ('llm', '61361'), ('tesseract', '161')] -> 61361
+2026-12-18 21:16:57 direct extraction: readout+images=12, data=0, tooltip=0, script=0, text=0 -> readout+images
