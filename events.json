@@ -32,27 +32,11 @@
   "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  },
  {
-  "id": "1797628580068-aws",
-  "t": "2026-12-18T21:16:20Z",
-  "host": "aws",
-  "level": "success",
-  "kind": "chart_open",
-  "text": "Chart is OPEN \u2014 aws watcher is extracting and submitting now"
- },
- {
-  "id": "1797628619092-aws",
-  "t": "2026-12-18T21:16:59Z",
-  "host": "aws",
-  "level": "success",
-  "kind": "graded",
-  "text": "Submitted 12 dates: 12/12 exact, best mark 1"
- },
- {
-  "id": "1797628620293-aws",
-  "t": "2026-12-18T21:17:00Z",
-  "host": "aws",
-  "level": "success",
-  "kind": "done",
-  "text": "Full mark recorded (score 1). Watcher stopped."
+  "id": "1797629531864-actions",
+  "t": "2026-12-18T21:32:11Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  }
 ]
