@@ -1,2 +1,4 @@
 2026-12-18 16:59:58 [actions] polling /night-chart-status every 30s for 90s (standby while AWS is live)
 2026-12-18 16:59:59 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-18 17:02:52 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-18 17:02:52 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
