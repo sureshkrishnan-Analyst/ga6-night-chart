@@ -144,3 +144,5 @@
 2026-12-18 20:24:25 no chart open
 2026-12-18 20:24:55 AWS watcher is back; backup returns to standby
 2026-12-18 21:32:11 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-18 21:32:15 full mark already recorded - nothing to do
+2026-12-18 21:32:15 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
